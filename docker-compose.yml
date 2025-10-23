@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+  java8-dev:
+    image: openjdk:8-jdk
+
+    container_name: java8_bridge_env
+
+    volumes:
+      - ./src:/app/src
+
+    working_dir: /app
+
+    command: tail -f /dev/null
